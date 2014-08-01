@@ -22,6 +22,7 @@ _Creates a datapoint with the supplied properties (all are required) and returns
 **response**
 
 ```javascript
+Status: 201
 {
   id: integer,
   label: String,
@@ -47,6 +48,7 @@ _Updates (only) the supplied properties on the DataPoint. All fields are optiona
 **response**
 
 ```javascript
+Status: 200
 {
   id: integer,
   label: String,
@@ -59,6 +61,10 @@ _Updates (only) the supplied properties on the DataPoint. All fields are optiona
 
 _Destroys a DataPoint and its associated Measurements_
 
+**response**
+```javascript
+Status: 200
+```
 ### GET /longitudinal/datapoint/:id
 
 _Retrieves a DataPoint_
@@ -66,6 +72,7 @@ _Retrieves a DataPoint_
 **response**
 
 ```javascript
+Status: 200
 {
   id: integer,
   label: String,
