@@ -7,7 +7,7 @@ _DataPoints are a holder for a collection of measurements. And have the followin
 
 ### POST /longitudinal/datapoints
 
-_Creates a datapoint according with the supplied properties and returns the created entry_
+_Creates a datapoint with the supplied properties (all are required) and returns the created entry_
 
 **request**
 
@@ -18,7 +18,6 @@ _Creates a datapoint according with the supplied properties and returns the crea
   unit: String  
 }
 ```
-     
 
 **response**
 
@@ -33,7 +32,28 @@ _Creates a datapoint according with the supplied properties and returns the crea
 
 ### PUT /longitudinal/datapoint/:id
 
-_Updates (only) the supplied properties on the DataPoint_
+_Updates (only) the supplied properties on the DataPoint. All fields are optional_
+
+**request**
+
+```javascript
+{
+  label: String,
+  quantity: String,
+  unit: String  
+}
+```
+     
+**response**
+
+```javascript
+{
+  id: integer,
+  label: String,
+  quantity: String,
+  unit: String  
+}
+```
 
 ### DELETE /longitudinal/datapoint/:id
 
@@ -42,3 +62,14 @@ _Destroys a DataPoint and its associated Measurements_
 ### GET /longitudinal/datapoint/:id
 
 _Retrieves a DataPoint_
+
+**response**
+
+```javascript
+{
+  id: integer,
+  label: String,
+  quantity: String,
+  unit: String  
+}
+```
