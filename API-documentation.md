@@ -31,7 +31,7 @@ Status: 201
 }
 ```
 
-### PUT /longitudinal/datapoint/:id
+### PUT /longitudinal/datapoints/:id
 
 _Updates (only) the supplied properties on the DataPoint. All fields are optional_
 
@@ -57,7 +57,7 @@ Status: 200
 }
 ```
 
-### DELETE /longitudinal/datapoint/:id
+### DELETE /longitudinal/datapoints/:id
 
 _Destroys a DataPoint and its associated Measurements_
 
@@ -65,7 +65,7 @@ _Destroys a DataPoint and its associated Measurements_
 ```javascript
 Status: 200
 ```
-### GET /longitudinal/datapoint/:id
+### GET /longitudinal/datapoints/:id
 
 _Retrieves a DataPoint_
 
