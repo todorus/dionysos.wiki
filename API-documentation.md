@@ -80,3 +80,85 @@ Status: 200
   unit: String  
 }
 ```
+
+
+
+
+
+
+# Measurements
+
+_Measurements are samples taken at a certain point in time_
+* **value, String/integer/float** _the value of the sample_
+* **time, TimeStamp** _the time at which the sample was taken, in ISO format_
+
+### POST /longitudinal/datapoints/:datapoint_id/measurements
+
+_Creates a measurement with the supplied properties and returns the created entry. The time is optional. If none is given the server will use the current time._
+
+**request**
+
+```javascript
+{
+  value: String/integer/float,
+  time: TimeStamp
+}
+```
+
+**response**
+
+```javascript
+Status: 201
+{
+  id: integer,
+  value: String/integer/float,
+  time: TimeStamp  
+}
+```
+
+### PUT /longitudinal/datapoints/:datapoint_id/measurements/:measurement_id
+
+_Updates (only) the supplied properties on the Measurement. All fields are optional_
+
+**request**
+
+```javascript
+{
+  value: String/integer/float,
+  time: TimeStamp  
+}
+```
+     
+**response**
+
+```javascript
+Status: 200
+{
+  id: integer,
+  value: String/integer/float,
+  time: TimeStamp  
+}
+```
+
+### DELETE /longitudinal/datapoints/:datapoint_id/measurements/:measurement_id
+
+_Destroys a Measurement_
+
+**response**
+```javascript
+Status: 200
+```
+### GET /longitudinal/datapoints/:datapoint_id/measurements/:measurement_id
+
+_Retrieves a DataPoint_
+
+**response**
+
+```javascript
+Status: 200
+{
+  id: integer,
+  value: String/integer/float,
+  time: TimeStamp 
+}
+```
