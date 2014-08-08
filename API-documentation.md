@@ -4,6 +4,12 @@ _DataPoints are a holder for a collection of measurements. And have the followin
 * **label, String** _an arbitrary name for the user to differentiate between several DataPoints_
 * **quantity, String** _the physical quantity like "Velocity" or "Temperature"_
 * **unit, String** _the unit of measurement like "m/s" or "°C"_
+* **datatype, integer** _the datatype of the measurements. Currently String, integer and float are supported_
+
+**Datatypes**
+* String = 1
+* integer = 2
+* float = 3
 
 ### POST /longitudinal/datapoints
 
@@ -15,7 +21,8 @@ _Creates a datapoint with the supplied properties (all are required) and returns
 {
   label: String,
   quantity: String,
-  unit: String  
+  unit: String,
+  datatype: integer  
 }
 ```
 
@@ -27,7 +34,8 @@ Status: 201
   id: integer,
   label: String,
   quantity: String,
-  unit: String  
+  unit: String,
+  datatype: integer  
 }
 ```
 
@@ -41,7 +49,8 @@ _Updates (only) the supplied properties on the DataPoint. All fields are optiona
 {
   label: String,
   quantity: String,
-  unit: String  
+  unit: String,
+  datatype: integer  
 }
 ```
      
@@ -53,7 +62,8 @@ Status: 200
   id: integer,
   label: String,
   quantity: String,
-  unit: String  
+  unit: String,
+  datatype: integer  
 }
 ```
 
@@ -77,14 +87,10 @@ Status: 200
   id: integer,
   label: String,
   quantity: String,
-  unit: String  
+  unit: String,
+  datatype: integer  
 }
 ```
-
-
-
-
-
 
 # Measurements
 
