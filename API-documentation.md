@@ -188,7 +188,7 @@ Status: 200
 
 # Observables
 
-_Observables are used to group DataPoints. In the future they can also be used to group other items as well, such as triggers/listeners.
+_Observables are used to group DataPoints. In the future they can also be used to group other items as well, such as triggers/listeners._
 * **label, String** _an arbitrary name for the user to differentiate between several Observables_
 
 ### POST /longitudinal/observables
