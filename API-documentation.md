@@ -243,6 +243,26 @@ _Destroys an Observable_
 ```javascript
 Status: 200
 ```
+
+### GET /longitudinal/observables
+
+_Retrieves all Observables_
+
+**response**
+
+```javascript
+Status: 200
+[
+  {
+    id: integer,
+    label: String 
+  },
+  {
+    id: integer,
+    label: String 
+  }
+]
+```
 ### GET /longitudinal/observables/:id
 
 _Retrieves an Observable_
